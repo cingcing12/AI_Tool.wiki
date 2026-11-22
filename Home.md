@@ -13,7 +13,7 @@
 | :---: | :--- | :--- | :--- | :--- |
 | **1** | **Vong Sokpheak** | `DUC-PG-A-2024146` | **Project Manager** | Project planning, timeline management, AI TTS neural dubbing architecture, team coordination & presentation. |
 | **2** | **Veasna Reaksa** | `DUC-PG-A-20240586` | **Frontend Dev** | Tkinter desktop GUI, Canvas cinema video player, YouTube double-click seeking (`-10s` / `+10s`), timeline scrubber & custom widgets. |
-| **3** | **Eang Panha** | `DUC-PG-A-2024` | **Backend Dev** | FFmpeg video decoding pipeline, pure audio-video muxing (`-map 0:v:0 -map 1:a:0`), original sound removal, and multi-provider Khmer translation. |
+| **3** | **Eang Panha** | `DUC-PG-A-20240873` | **Backend Dev** | FFmpeg video decoding pipeline, pure audio-video muxing (`-map 0:v:0 -map 1:a:0`), original sound removal, and multi-provider Khmer translation. |
 | **4** | **Nok Sreylinh** | `DUC-PG-A-2024052` | **QA & DevOps Specialist** | System QA testing, test datasets (16:9, 9:16 vertical), Windows audio device routing daemon (`audio_daemon.ps1`), 1-click launchers (`run.bat`, `run.ps1`). |
 | **5** | **Him Lihour** | `DUC-PG-A-20240776` | **Backend Dev** | Speech-to-Text transcription engine, 16kHz vocal enhancement, 7s/5s sliding-window subtitle generation, and SRT timestamp formatter. |
 
